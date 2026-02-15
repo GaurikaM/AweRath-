@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Awerath | Checkout</title>
+  <link rel="stylesheet" href="deco.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="logo">Awerath</div>
+</header>
+
+<div class="checkout-container">
+
+  <!-- LEFT: SHIPPING + PAYMENT -->
+  <div class="checkout-left card">
+
+    <h2>Shipping Details</h2>
+
+    <div class="form-group">
+      <label>Full Name</label>
+      <input type="text" placeholder="Enter your full name">
+    </div>
+
+    <div class="form-group">
+      <label>Email</label>
+      <input type="email" placeholder="Enter your email">
+    </div>
+
+    <div class="form-group">
+      <label>Address</label>
+      <input type="text" placeholder="Street address">
+    </div>
+
+    <div class="form-row">
+      <input type="text" placeholder="City">
+      <input type="text" placeholder="Postal Code">
+    </div>
+
+    <div class="form-group">
+      <label>Phone Number</label>
+      <input type="text" placeholder="+91">
+    </div>
+
+    <h2 style="margin-top:30px;">Payment Method</h2>
+
+    <div class="payment-options">
+      <label class="payment-option">
+        <input type="radio" name="payment" checked>
+        Credit / Debit Card
+      </label>
+
+      <label class="payment-option">
+        <input type="radio" name="payment">
+        UPI
+      </label>
+
+      <label class="payment-option">
+        <input type="radio" name="payment">
+        Cash on Delivery
+      </label>
+    </div>
+
+    <button class="btn btn-black place-order-btn">
+        <a href="order.html">
+      Place Order</a>
+    </button>
+
+  </div>
+
+
+  <!-- RIGHT: ORDER SUMMARY -->
+  <div class="checkout-right card">
+
+    <h2>Order Summary</h2>
+
+    <div class="summary-item">
+      <span>Tarini Tote × 1</span>
+      <span>₹649</span>
+    </div>
+
+    <div class="summary-item">
+      <span>Papayaya Tote × 1</span>
+      <span>₹649</span>
+    </div>
+
+    <hr>
+
+    <div class="summary-item">
+      <span>Shipping</span>
+      <span>₹100</span>
+    </div>
+
+    <div class="summary-total">
+      <strong>Total</strong>
+      <strong>₹1398</strong>
+    </div>
+
+  </div>
+
+</div>
+
+</body>
+</html>
